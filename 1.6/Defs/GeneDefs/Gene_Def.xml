@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  <GeneDef ParentName="GeneMeleeDamageBase">
+    <defName>MeleeDamage_Lesser</defName>
+    <label>sickly melee damage</label>
+    <labelShortAdj>sickly melee</labelShortAdj>
+    <description>Carriers of this gene do less damage in close-quarters combat. The same diseases that bring toughness also weaken the blows of this gene's carriers.</description>
+    <iconPath>UIGenes/Gene_LesserAttack</iconPath>
+    <displayOrderInCategory>35</displayOrderInCategory>
+    <statFactors>
+      <MeleeDamageFactor>0.75</MeleeDamageFactor>
+    </statFactors>
+    <biostatMet>1</biostatMet>
+    <symbolPack>
+      <prefixSymbols>
+        <li><symbol>puno</symbol></li>
+        <li><symbol>weak</symbol></li>
+        <li><symbol>poke</symbol></li>
+        <li><symbol>flab</symbol></li>
+        <li><symbol>anemo</symbol></li>
+      </prefixSymbols>
+    </symbolPack>
+  </GeneDef>
+
+    <GeneDef>
+    <defName>Disease_Rush</defName>
+    <label>powered by disease</label>
+    <description>Carriers of this gene are envigorated when they are ill or infected, granting them unnatural and unholy energy.</description>
+    <iconPath>UIGenes/Gene_DiseaseRush</iconPath>
+    <displayOrderInCategory>77</displayOrderInCategory>
+
+    <conditionalStatAffecters>	
+         <li Class="EBSGFramework.ConditionalStatAffector_Hediffs">
+            <label>label</label>
+             <statFactors>
+              <MoveSpeed>1.5</MoveSpeed>
+              <WorkSpeedGlobal>1.3</WorkSpeedGlobal>
+              <PsychicSensitivity>1.25</PsychicSensitivity>
+              <IncomingDamageFactor>0.5</IncomingDamageFactor>
+              <MeleeDamageFactor>1.5</MeleeDamageFactor>
+            </statFactors>
+
+            <statOffsets>
+              <MentalBreakThreshold>1.2</MentalBreakThreshold>
+            </statOffsets>
+
+    <anyOfHediffs>
+      <li>Malaria</li>
+      <li>SleepingSickness</li>
+      <li>Flu</li>
+      <li>Plague</li>
+      <li>GutWorms</li>
+      <li>MuscleParasites</li>
+      <li>WoundInfection</li>
+      <li>ScariaInfection</li>
+       </anyOfHediffs>
+         </li>
+     </conditionalStatAffecters>
+
+    <biostatMet>1</biostatMet>
+
+  </GeneDef>
+</Defs>

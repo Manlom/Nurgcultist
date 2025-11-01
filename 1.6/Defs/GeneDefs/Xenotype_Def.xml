@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+<XenotypeDef>
+    <defName>MNL_NurgleCultist</defName>
+    <label>Nurglie Cultist</label>
+    <description>Brawnum are the result of an experiment splicing together human and bovine DNA. This has left them with a muscular body, distinct bovine features, long and shaggy fur covering large portions of their body, and curious bone spikes that jut out from the bottom of their face.  They are suited for hard labor like planting and construction, and they have the constitution to shrug off the typical injuries that come from that job and just keep working away. But what is most notable about them is their powerful build and especially muscular arms. These enable the brawnum to carry far more than a baseliner, though their sheer size means that they require more rest and food as well. In addition, their muscles, while perfect for hauling, are ill-suited for fine motor control, making their melee strikes slow and clumsy and their art rather dire to look at.
+\n\nBrawnum were initially created by an agricultural corporation to try and increase the efficiency of their operations. This initiative ended up being a massive success, and they were soon integrated into construction megacorps, interstellar shipping companies, and colonization initiatives. Long after the company that created them stopped existing, brawnum were scattered far across the galaxy. To this day, it is not uncommon to see a brawnum working in some manner, whether it is the fields on a vast farm-world, the picturesque gardens of a glitterworld, or the sparse farms of a rimworld.</description>
+    <descriptionShort>Brawnum are the result of an experiment splicing together human and bovine DNA. This has left them with a muscular body, distinct bovine features, long and shaggy fur covering large portions of their body, and curious bone spikes that jut out from the bottom of their face.  They are suited for hard labor like planting and construction, and they have the constitution to shrug off the typical injuries that come from that job and just keep working away. But what is most notable about them is their powerful build and especially muscular arms. These enable the brawnum to carry far more than a baseliner, though their sheer size means that they require more rest and food as well. In addition, their muscles, while perfect for hauling, are ill-suited for fine motor control, making their melee strikes slow and clumsy and their art rather dire to look at.</descriptionShort>
+    <iconPath>UIGenes/NurgCultist</iconPath>
+    <inheritable>true</inheritable>
+    <combatPowerFactor>1</combatPowerFactor>
+    <nameMaker>NamerPersonYttakin</nameMaker>
+    <chanceToUseNameMaker>1</chanceToUseNameMaker>
+    <genes>
+      <li>Body_Hulk</li>
+      <li>Body_Fat</li>
+      <li>Body_Standard</li>
+      <li>MeleeDamage_Lesser</li>
+      <li>Disease_Rush</li>
+      <li>WoundHealing_Fast</li>
+      <li>MoveSpeed_Slow</li>
+      <li>ToxResist_Partial</li>
+      <li>Robust</li>
+      <li>Beauty_VeryUgly</li>
+      <li>StrongStomach</li>   
+      <li>Superclotting</li>
+      <li>AptitudeTerrible_Artistic</li>
+    </genes>
+  </XenotypeDef>
+
+</Defs>
